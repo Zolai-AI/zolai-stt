@@ -4,10 +4,10 @@ Planning-stage repo for Tedim Zolai (ZVS 2018) speech-to-text.
 
 ## Status
 
-Not yet created on GitHub. Awaiting Peter's decision on:
-- Whether to create the `zolai-stt` repo in the Zolai-AI org
-- Scope: STT model, training data, inference pipeline
-- No GPU on peter-pa — Kaggle would provide training compute when data is ready
+Created on GitHub: https://github.com/Zolai-AI/zolai-stt
+
+Scope: STT model, training data, inference pipeline for Tedim Zolai speech-to-text.
+No GPU on peter-pa — Kaggle would provide training compute when data is ready.
 
 ## Working mode (when active)
 
